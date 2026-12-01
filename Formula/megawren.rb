@@ -1,8 +1,8 @@
 class Megawren < Formula
   desc "Terminal file browser and transfer client for MEGA"
   homepage "https://github.com/def324/megawren"
-  url "https://github.com/def324/megawren/archive/refs/tags/v0.4.0.tar.gz"
-  sha256 "fe5b8fdac96ad2f48e5ffc6cf4460d5826e0970ad9b9747d42c1bbcd7154bb5b"
+  url "https://github.com/def324/megawren/archive/refs/tags/v0.4.1.tar.gz"
+  sha256 "c2b37c33d137d027cda441e0d55cc862d93770bf0c8289a3fa7bae7cfa8d6331"
   license "MIT"
 
   bottle do
