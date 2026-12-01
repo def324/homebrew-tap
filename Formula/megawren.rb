@@ -6,11 +6,11 @@ class Megawren < Formula
   license "MIT"
 
   bottle do
-    root_url "https://github.com/def324/homebrew-tap/releases/download/megawren-0.4.0"
-    sha256 cellar: :any, arm64_tahoe:   "ddce23a37b25b253f4c7ecde1ae74f26f131f34cb4c8418de254fb2399edaae0"
-    sha256 cellar: :any, arm64_sequoia: "4ec521f93cfa129b3e26d2c9a9cf4b7415d9342d836197bfde59f00b5890169f"
-    sha256 cellar: :any, arm64_linux:   "600e44815b88ee31459eaf48fa9f97f62a021a126c33c45625328720e47d11f9"
-    sha256 cellar: :any, x86_64_linux:  "a1a57093ca86b827263d8e025ab7a426135c2dcc056aa4627cbaae3ed2f5d384"
+    root_url "https://github.com/def324/homebrew-tap/releases/download/megawren-0.4.1"
+    sha256 cellar: :any, arm64_tahoe:   "0aabba86ab380560f9b73c7b839126e439d64f3152ad196730400eec8679e972"
+    sha256 cellar: :any, arm64_sequoia: "de21277caae332ef890839bcaee7b0dd1995daabf61c0406830a21f7201f7e77"
+    sha256 cellar: :any, arm64_linux:   "b85c5596cc719b854a1a11f39724830c83271b58959d5951277b1e9a2054e20d"
+    sha256 cellar: :any, x86_64_linux:  "9785465ee8feb1232019f68988c1272a383b33dc1c72199a28605b0cc5108cc4"
   end
 
   depends_on "cmake" => :build
