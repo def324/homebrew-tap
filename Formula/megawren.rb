@@ -1,8 +1,8 @@
 class Megawren < Formula
   desc "Terminal file browser and transfer client for MEGA"
   homepage "https://github.com/def324/megawren"
-  url "https://github.com/def324/megawren/archive/refs/tags/v0.4.1.tar.gz"
-  sha256 "c2b37c33d137d027cda441e0d55cc862d93770bf0c8289a3fa7bae7cfa8d6331"
+  url "https://github.com/def324/megawren/archive/refs/tags/v0.4.2.tar.gz"
+  sha256 "236bc275cfe6d2a92d6762ea45642ca0e3851fa5eee2f4bb5d2f50b34a812e40"
   license "MIT"
 
   bottle do
@@ -22,6 +22,7 @@ class Megawren < Formula
   depends_on "zstd"
 
   uses_from_macos "python" => :build
+  uses_from_macos "rsync" => :build
   uses_from_macos "curl"
   uses_from_macos "sqlite"
 
@@ -55,7 +56,7 @@ class Megawren < Formula
     ENV["BUILD_JOBS"] = ENV.make_jobs.to_s
     ENV["ZSTD_SYS_USE_PKG_CONFIG"] = "1"
     system "./scripts/build-sdk.sh", "-DCMAKE_INSTALL_PREFIX=#{libexec}", "-DCMAKE_INSTALL_LIBDIR=lib",
-                                    "-DCMAKE_INSTALL_INCLUDEDIR=#{sdk}/include"
+                                    "-DCMAKE_INSTALL_INCLUDEDIR=#{buildpath}/target/sdk/include"
     (libexec/"lib").install Dir["target/sdk/lib/libSDKlib*"]
     system "./scripts/cargo.sh", "build", "--release", "--locked", "--offline"
     bin.install "target/release/megawren"
