@@ -1,8 +1,8 @@
 class Megawren < Formula
   desc "Terminal file browser and transfer client for MEGA"
   homepage "https://github.com/def324/megawren"
-  url "https://github.com/def324/megawren/archive/refs/tags/v0.4.4.tar.gz"
-  sha256 "ebd297b7e397db2b14976e6568af06cbb50c9f2e3f9c9fb0b833bb7b28dd8712"
+  url "https://github.com/def324/megawren/archive/refs/tags/v0.5.0.tar.gz"
+  sha256 "d4705cab2c8ddb01568470116beb685380ae294ee6c7483aef8985aa4935065e"
   license "MIT"
 
   bottle do
@@ -36,9 +36,9 @@ class Megawren < Formula
 
   # The official SDK is a pinned upstream submodule without a standalone core formula.
   resource "mega-sdk" do
-    url "https://github.com/meganz/sdk/archive/0fcdb9f6dec3914e0be709d9bbc47b107b949976.tar.gz"
-    version "10.22.1"
-    sha256 "de5a540e62a6e85fd229c0dccfb3c117d137d050bd19a0dd1141e8aaa0a365f5"
+    url "https://github.com/meganz/sdk/archive/8576e539c973fb718951ce7e0f36025b3f39833b.tar.gz"
+    version "10.23.0"
+    sha256 "4930f96af6a5427512d2f95fbd306bc623e57745a515df3802d651d7b0829ee8"
   end
 
   deny_network_access!
